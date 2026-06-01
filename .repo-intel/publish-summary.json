@@ -1,0 +1,25 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/my-NRFdongle-zmk-config",
+    "generatedAt":  "2026-06-01T06:06:25.2996757Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  2,
+    "totalBytes":  21149,
+    "maps":  [
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/origin/main",
+                     "commit":  "2d0e07a451bf3044f2a87113fd44a59d91b22717",
+                     "path":  ".repo-intel/branches/remote-origin/main__2d0e07a451bf/repo-map-full.json",
+                     "bytes":  7280
+                 },
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "146d01a835d72611d6c821b1610b195d9a18270c",
+                     "path":  ".repo-intel/branches/remote-origin/master__146d01a835d7/repo-map-full.json",
+                     "bytes":  7574
+                 }
+             ]
+}
